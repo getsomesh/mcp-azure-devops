@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "azure-devops": {
+      "command": "node",
+      "args": ["c:/Users/somesh.rajasekar/Apps/mcp-azure-devops/dist/index.js"],
+      "cwd": "c:/Users/somesh.rajasekar/Apps/mcp-azure-devops",
+      "env": {
+        "AZURE_DEVOPS_ORG_URL": "https://yourorg.visualstudio.com",
+        "AZURE_DEVOPS_PAT": "your-personal-access-token"
+      }
+    }
+  }
+}
